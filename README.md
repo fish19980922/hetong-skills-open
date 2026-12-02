@@ -1,5 +1,7 @@
 # hetong-skills
 
+当前维护者：`fish19980922`
+
 中文商务合同技能包，支持项目级Agent Skills。此仓库仅包含通用方法、经授权的条款库及虚构测试材料，不包含真实合同、客户资料或审核成果。
 
 本分支记录 **2.1.0-dev.4（develop 候选版本，尚未正式发布）**。稳定安装固定到已发布标签，不把develop或main的最新提交当作稳定版本。
@@ -51,16 +53,16 @@ Word文档需要打开、查看或进行客户端验收时，默认使用WPS；�
 开发试用：
 
 ```bash
-git clone --branch develop https://github.com/mmhsdxwdxx/hetong-skills.git
-cd hetong-skills
+git clone --branch open-source https://github.com/fish19980922/hetong-skills-open.git
+cd hetong-skills-open
 ./scripts/install.sh /path/to/your-project
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone --branch develop https://github.com/mmhsdxwdxx/hetong-skills.git
-cd hetong-skills
+git clone --branch open-source https://github.com/fish19980922/hetong-skills-open.git
+cd hetong-skills-open
 .\scripts\install.ps1 -Target "$HOME\Projects\hetong-test"
 ```
 
